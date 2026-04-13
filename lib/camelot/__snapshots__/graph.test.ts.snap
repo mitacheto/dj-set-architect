@@ -1,0 +1,1014 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`adjacency list snapshot > matches the expected full adjacency structure 1`] = `
+{
+  "10A": [
+    {
+      "to": "10A",
+      "type": "SAME_KEY",
+      "weight": 0,
+    },
+    {
+      "to": "11A",
+      "type": "ADJACENT_PLUS_1",
+      "weight": 1,
+    },
+    {
+      "to": "9A",
+      "type": "ADJACENT_MINUS_1",
+      "weight": 1,
+    },
+    {
+      "to": "10B",
+      "type": "RELATIVE_MAJOR_MINOR",
+      "weight": 1,
+    },
+    {
+      "to": "9B",
+      "type": "DIAGONAL_DOMINANT",
+      "weight": 2,
+    },
+    {
+      "to": "12A",
+      "type": "ENERGY_BOOST_2",
+      "weight": 3,
+    },
+    {
+      "to": "1B",
+      "type": "PARALLEL_KEY",
+      "weight": 5,
+    },
+    {
+      "to": "5A",
+      "type": "SEMITONE_UP",
+      "weight": 5,
+    },
+  ],
+  "10B": [
+    {
+      "to": "10B",
+      "type": "SAME_KEY",
+      "weight": 0,
+    },
+    {
+      "to": "11B",
+      "type": "ADJACENT_PLUS_1",
+      "weight": 1,
+    },
+    {
+      "to": "9B",
+      "type": "ADJACENT_MINUS_1",
+      "weight": 1,
+    },
+    {
+      "to": "10A",
+      "type": "RELATIVE_MAJOR_MINOR",
+      "weight": 1,
+    },
+    {
+      "to": "11A",
+      "type": "DIAGONAL_DOMINANT",
+      "weight": 2,
+    },
+    {
+      "to": "12B",
+      "type": "ENERGY_BOOST_2",
+      "weight": 3,
+    },
+    {
+      "to": "7A",
+      "type": "PARALLEL_KEY",
+      "weight": 5,
+    },
+    {
+      "to": "5B",
+      "type": "SEMITONE_UP",
+      "weight": 5,
+    },
+  ],
+  "11A": [
+    {
+      "to": "11A",
+      "type": "SAME_KEY",
+      "weight": 0,
+    },
+    {
+      "to": "12A",
+      "type": "ADJACENT_PLUS_1",
+      "weight": 1,
+    },
+    {
+      "to": "10A",
+      "type": "ADJACENT_MINUS_1",
+      "weight": 1,
+    },
+    {
+      "to": "11B",
+      "type": "RELATIVE_MAJOR_MINOR",
+      "weight": 1,
+    },
+    {
+      "to": "10B",
+      "type": "DIAGONAL_DOMINANT",
+      "weight": 2,
+    },
+    {
+      "to": "1A",
+      "type": "ENERGY_BOOST_2",
+      "weight": 3,
+    },
+    {
+      "to": "2B",
+      "type": "PARALLEL_KEY",
+      "weight": 5,
+    },
+    {
+      "to": "6A",
+      "type": "SEMITONE_UP",
+      "weight": 5,
+    },
+  ],
+  "11B": [
+    {
+      "to": "11B",
+      "type": "SAME_KEY",
+      "weight": 0,
+    },
+    {
+      "to": "12B",
+      "type": "ADJACENT_PLUS_1",
+      "weight": 1,
+    },
+    {
+      "to": "10B",
+      "type": "ADJACENT_MINUS_1",
+      "weight": 1,
+    },
+    {
+      "to": "11A",
+      "type": "RELATIVE_MAJOR_MINOR",
+      "weight": 1,
+    },
+    {
+      "to": "12A",
+      "type": "DIAGONAL_DOMINANT",
+      "weight": 2,
+    },
+    {
+      "to": "1B",
+      "type": "ENERGY_BOOST_2",
+      "weight": 3,
+    },
+    {
+      "to": "8A",
+      "type": "PARALLEL_KEY",
+      "weight": 5,
+    },
+    {
+      "to": "6B",
+      "type": "SEMITONE_UP",
+      "weight": 5,
+    },
+  ],
+  "12A": [
+    {
+      "to": "12A",
+      "type": "SAME_KEY",
+      "weight": 0,
+    },
+    {
+      "to": "1A",
+      "type": "ADJACENT_PLUS_1",
+      "weight": 1,
+    },
+    {
+      "to": "11A",
+      "type": "ADJACENT_MINUS_1",
+      "weight": 1,
+    },
+    {
+      "to": "12B",
+      "type": "RELATIVE_MAJOR_MINOR",
+      "weight": 1,
+    },
+    {
+      "to": "11B",
+      "type": "DIAGONAL_DOMINANT",
+      "weight": 2,
+    },
+    {
+      "to": "2A",
+      "type": "ENERGY_BOOST_2",
+      "weight": 3,
+    },
+    {
+      "to": "3B",
+      "type": "PARALLEL_KEY",
+      "weight": 5,
+    },
+    {
+      "to": "7A",
+      "type": "SEMITONE_UP",
+      "weight": 5,
+    },
+  ],
+  "12B": [
+    {
+      "to": "12B",
+      "type": "SAME_KEY",
+      "weight": 0,
+    },
+    {
+      "to": "1B",
+      "type": "ADJACENT_PLUS_1",
+      "weight": 1,
+    },
+    {
+      "to": "11B",
+      "type": "ADJACENT_MINUS_1",
+      "weight": 1,
+    },
+    {
+      "to": "12A",
+      "type": "RELATIVE_MAJOR_MINOR",
+      "weight": 1,
+    },
+    {
+      "to": "1A",
+      "type": "DIAGONAL_DOMINANT",
+      "weight": 2,
+    },
+    {
+      "to": "2B",
+      "type": "ENERGY_BOOST_2",
+      "weight": 3,
+    },
+    {
+      "to": "9A",
+      "type": "PARALLEL_KEY",
+      "weight": 5,
+    },
+    {
+      "to": "7B",
+      "type": "SEMITONE_UP",
+      "weight": 5,
+    },
+  ],
+  "1A": [
+    {
+      "to": "1A",
+      "type": "SAME_KEY",
+      "weight": 0,
+    },
+    {
+      "to": "2A",
+      "type": "ADJACENT_PLUS_1",
+      "weight": 1,
+    },
+    {
+      "to": "12A",
+      "type": "ADJACENT_MINUS_1",
+      "weight": 1,
+    },
+    {
+      "to": "1B",
+      "type": "RELATIVE_MAJOR_MINOR",
+      "weight": 1,
+    },
+    {
+      "to": "12B",
+      "type": "DIAGONAL_DOMINANT",
+      "weight": 2,
+    },
+    {
+      "to": "3A",
+      "type": "ENERGY_BOOST_2",
+      "weight": 3,
+    },
+    {
+      "to": "4B",
+      "type": "PARALLEL_KEY",
+      "weight": 5,
+    },
+    {
+      "to": "8A",
+      "type": "SEMITONE_UP",
+      "weight": 5,
+    },
+  ],
+  "1B": [
+    {
+      "to": "1B",
+      "type": "SAME_KEY",
+      "weight": 0,
+    },
+    {
+      "to": "2B",
+      "type": "ADJACENT_PLUS_1",
+      "weight": 1,
+    },
+    {
+      "to": "12B",
+      "type": "ADJACENT_MINUS_1",
+      "weight": 1,
+    },
+    {
+      "to": "1A",
+      "type": "RELATIVE_MAJOR_MINOR",
+      "weight": 1,
+    },
+    {
+      "to": "2A",
+      "type": "DIAGONAL_DOMINANT",
+      "weight": 2,
+    },
+    {
+      "to": "3B",
+      "type": "ENERGY_BOOST_2",
+      "weight": 3,
+    },
+    {
+      "to": "10A",
+      "type": "PARALLEL_KEY",
+      "weight": 5,
+    },
+    {
+      "to": "8B",
+      "type": "SEMITONE_UP",
+      "weight": 5,
+    },
+  ],
+  "2A": [
+    {
+      "to": "2A",
+      "type": "SAME_KEY",
+      "weight": 0,
+    },
+    {
+      "to": "3A",
+      "type": "ADJACENT_PLUS_1",
+      "weight": 1,
+    },
+    {
+      "to": "1A",
+      "type": "ADJACENT_MINUS_1",
+      "weight": 1,
+    },
+    {
+      "to": "2B",
+      "type": "RELATIVE_MAJOR_MINOR",
+      "weight": 1,
+    },
+    {
+      "to": "1B",
+      "type": "DIAGONAL_DOMINANT",
+      "weight": 2,
+    },
+    {
+      "to": "4A",
+      "type": "ENERGY_BOOST_2",
+      "weight": 3,
+    },
+    {
+      "to": "5B",
+      "type": "PARALLEL_KEY",
+      "weight": 5,
+    },
+    {
+      "to": "9A",
+      "type": "SEMITONE_UP",
+      "weight": 5,
+    },
+  ],
+  "2B": [
+    {
+      "to": "2B",
+      "type": "SAME_KEY",
+      "weight": 0,
+    },
+    {
+      "to": "3B",
+      "type": "ADJACENT_PLUS_1",
+      "weight": 1,
+    },
+    {
+      "to": "1B",
+      "type": "ADJACENT_MINUS_1",
+      "weight": 1,
+    },
+    {
+      "to": "2A",
+      "type": "RELATIVE_MAJOR_MINOR",
+      "weight": 1,
+    },
+    {
+      "to": "3A",
+      "type": "DIAGONAL_DOMINANT",
+      "weight": 2,
+    },
+    {
+      "to": "4B",
+      "type": "ENERGY_BOOST_2",
+      "weight": 3,
+    },
+    {
+      "to": "11A",
+      "type": "PARALLEL_KEY",
+      "weight": 5,
+    },
+    {
+      "to": "9B",
+      "type": "SEMITONE_UP",
+      "weight": 5,
+    },
+  ],
+  "3A": [
+    {
+      "to": "3A",
+      "type": "SAME_KEY",
+      "weight": 0,
+    },
+    {
+      "to": "4A",
+      "type": "ADJACENT_PLUS_1",
+      "weight": 1,
+    },
+    {
+      "to": "2A",
+      "type": "ADJACENT_MINUS_1",
+      "weight": 1,
+    },
+    {
+      "to": "3B",
+      "type": "RELATIVE_MAJOR_MINOR",
+      "weight": 1,
+    },
+    {
+      "to": "2B",
+      "type": "DIAGONAL_DOMINANT",
+      "weight": 2,
+    },
+    {
+      "to": "5A",
+      "type": "ENERGY_BOOST_2",
+      "weight": 3,
+    },
+    {
+      "to": "6B",
+      "type": "PARALLEL_KEY",
+      "weight": 5,
+    },
+    {
+      "to": "10A",
+      "type": "SEMITONE_UP",
+      "weight": 5,
+    },
+  ],
+  "3B": [
+    {
+      "to": "3B",
+      "type": "SAME_KEY",
+      "weight": 0,
+    },
+    {
+      "to": "4B",
+      "type": "ADJACENT_PLUS_1",
+      "weight": 1,
+    },
+    {
+      "to": "2B",
+      "type": "ADJACENT_MINUS_1",
+      "weight": 1,
+    },
+    {
+      "to": "3A",
+      "type": "RELATIVE_MAJOR_MINOR",
+      "weight": 1,
+    },
+    {
+      "to": "4A",
+      "type": "DIAGONAL_DOMINANT",
+      "weight": 2,
+    },
+    {
+      "to": "5B",
+      "type": "ENERGY_BOOST_2",
+      "weight": 3,
+    },
+    {
+      "to": "12A",
+      "type": "PARALLEL_KEY",
+      "weight": 5,
+    },
+    {
+      "to": "10B",
+      "type": "SEMITONE_UP",
+      "weight": 5,
+    },
+  ],
+  "4A": [
+    {
+      "to": "4A",
+      "type": "SAME_KEY",
+      "weight": 0,
+    },
+    {
+      "to": "5A",
+      "type": "ADJACENT_PLUS_1",
+      "weight": 1,
+    },
+    {
+      "to": "3A",
+      "type": "ADJACENT_MINUS_1",
+      "weight": 1,
+    },
+    {
+      "to": "4B",
+      "type": "RELATIVE_MAJOR_MINOR",
+      "weight": 1,
+    },
+    {
+      "to": "3B",
+      "type": "DIAGONAL_DOMINANT",
+      "weight": 2,
+    },
+    {
+      "to": "6A",
+      "type": "ENERGY_BOOST_2",
+      "weight": 3,
+    },
+    {
+      "to": "7B",
+      "type": "PARALLEL_KEY",
+      "weight": 5,
+    },
+    {
+      "to": "11A",
+      "type": "SEMITONE_UP",
+      "weight": 5,
+    },
+  ],
+  "4B": [
+    {
+      "to": "4B",
+      "type": "SAME_KEY",
+      "weight": 0,
+    },
+    {
+      "to": "5B",
+      "type": "ADJACENT_PLUS_1",
+      "weight": 1,
+    },
+    {
+      "to": "3B",
+      "type": "ADJACENT_MINUS_1",
+      "weight": 1,
+    },
+    {
+      "to": "4A",
+      "type": "RELATIVE_MAJOR_MINOR",
+      "weight": 1,
+    },
+    {
+      "to": "5A",
+      "type": "DIAGONAL_DOMINANT",
+      "weight": 2,
+    },
+    {
+      "to": "6B",
+      "type": "ENERGY_BOOST_2",
+      "weight": 3,
+    },
+    {
+      "to": "1A",
+      "type": "PARALLEL_KEY",
+      "weight": 5,
+    },
+    {
+      "to": "11B",
+      "type": "SEMITONE_UP",
+      "weight": 5,
+    },
+  ],
+  "5A": [
+    {
+      "to": "5A",
+      "type": "SAME_KEY",
+      "weight": 0,
+    },
+    {
+      "to": "6A",
+      "type": "ADJACENT_PLUS_1",
+      "weight": 1,
+    },
+    {
+      "to": "4A",
+      "type": "ADJACENT_MINUS_1",
+      "weight": 1,
+    },
+    {
+      "to": "5B",
+      "type": "RELATIVE_MAJOR_MINOR",
+      "weight": 1,
+    },
+    {
+      "to": "4B",
+      "type": "DIAGONAL_DOMINANT",
+      "weight": 2,
+    },
+    {
+      "to": "7A",
+      "type": "ENERGY_BOOST_2",
+      "weight": 3,
+    },
+    {
+      "to": "8B",
+      "type": "PARALLEL_KEY",
+      "weight": 5,
+    },
+    {
+      "to": "12A",
+      "type": "SEMITONE_UP",
+      "weight": 5,
+    },
+  ],
+  "5B": [
+    {
+      "to": "5B",
+      "type": "SAME_KEY",
+      "weight": 0,
+    },
+    {
+      "to": "6B",
+      "type": "ADJACENT_PLUS_1",
+      "weight": 1,
+    },
+    {
+      "to": "4B",
+      "type": "ADJACENT_MINUS_1",
+      "weight": 1,
+    },
+    {
+      "to": "5A",
+      "type": "RELATIVE_MAJOR_MINOR",
+      "weight": 1,
+    },
+    {
+      "to": "6A",
+      "type": "DIAGONAL_DOMINANT",
+      "weight": 2,
+    },
+    {
+      "to": "7B",
+      "type": "ENERGY_BOOST_2",
+      "weight": 3,
+    },
+    {
+      "to": "2A",
+      "type": "PARALLEL_KEY",
+      "weight": 5,
+    },
+    {
+      "to": "12B",
+      "type": "SEMITONE_UP",
+      "weight": 5,
+    },
+  ],
+  "6A": [
+    {
+      "to": "6A",
+      "type": "SAME_KEY",
+      "weight": 0,
+    },
+    {
+      "to": "7A",
+      "type": "ADJACENT_PLUS_1",
+      "weight": 1,
+    },
+    {
+      "to": "5A",
+      "type": "ADJACENT_MINUS_1",
+      "weight": 1,
+    },
+    {
+      "to": "6B",
+      "type": "RELATIVE_MAJOR_MINOR",
+      "weight": 1,
+    },
+    {
+      "to": "5B",
+      "type": "DIAGONAL_DOMINANT",
+      "weight": 2,
+    },
+    {
+      "to": "8A",
+      "type": "ENERGY_BOOST_2",
+      "weight": 3,
+    },
+    {
+      "to": "9B",
+      "type": "PARALLEL_KEY",
+      "weight": 5,
+    },
+    {
+      "to": "1A",
+      "type": "SEMITONE_UP",
+      "weight": 5,
+    },
+  ],
+  "6B": [
+    {
+      "to": "6B",
+      "type": "SAME_KEY",
+      "weight": 0,
+    },
+    {
+      "to": "7B",
+      "type": "ADJACENT_PLUS_1",
+      "weight": 1,
+    },
+    {
+      "to": "5B",
+      "type": "ADJACENT_MINUS_1",
+      "weight": 1,
+    },
+    {
+      "to": "6A",
+      "type": "RELATIVE_MAJOR_MINOR",
+      "weight": 1,
+    },
+    {
+      "to": "7A",
+      "type": "DIAGONAL_DOMINANT",
+      "weight": 2,
+    },
+    {
+      "to": "8B",
+      "type": "ENERGY_BOOST_2",
+      "weight": 3,
+    },
+    {
+      "to": "3A",
+      "type": "PARALLEL_KEY",
+      "weight": 5,
+    },
+    {
+      "to": "1B",
+      "type": "SEMITONE_UP",
+      "weight": 5,
+    },
+  ],
+  "7A": [
+    {
+      "to": "7A",
+      "type": "SAME_KEY",
+      "weight": 0,
+    },
+    {
+      "to": "8A",
+      "type": "ADJACENT_PLUS_1",
+      "weight": 1,
+    },
+    {
+      "to": "6A",
+      "type": "ADJACENT_MINUS_1",
+      "weight": 1,
+    },
+    {
+      "to": "7B",
+      "type": "RELATIVE_MAJOR_MINOR",
+      "weight": 1,
+    },
+    {
+      "to": "6B",
+      "type": "DIAGONAL_DOMINANT",
+      "weight": 2,
+    },
+    {
+      "to": "9A",
+      "type": "ENERGY_BOOST_2",
+      "weight": 3,
+    },
+    {
+      "to": "10B",
+      "type": "PARALLEL_KEY",
+      "weight": 5,
+    },
+    {
+      "to": "2A",
+      "type": "SEMITONE_UP",
+      "weight": 5,
+    },
+  ],
+  "7B": [
+    {
+      "to": "7B",
+      "type": "SAME_KEY",
+      "weight": 0,
+    },
+    {
+      "to": "8B",
+      "type": "ADJACENT_PLUS_1",
+      "weight": 1,
+    },
+    {
+      "to": "6B",
+      "type": "ADJACENT_MINUS_1",
+      "weight": 1,
+    },
+    {
+      "to": "7A",
+      "type": "RELATIVE_MAJOR_MINOR",
+      "weight": 1,
+    },
+    {
+      "to": "8A",
+      "type": "DIAGONAL_DOMINANT",
+      "weight": 2,
+    },
+    {
+      "to": "9B",
+      "type": "ENERGY_BOOST_2",
+      "weight": 3,
+    },
+    {
+      "to": "4A",
+      "type": "PARALLEL_KEY",
+      "weight": 5,
+    },
+    {
+      "to": "2B",
+      "type": "SEMITONE_UP",
+      "weight": 5,
+    },
+  ],
+  "8A": [
+    {
+      "to": "8A",
+      "type": "SAME_KEY",
+      "weight": 0,
+    },
+    {
+      "to": "9A",
+      "type": "ADJACENT_PLUS_1",
+      "weight": 1,
+    },
+    {
+      "to": "7A",
+      "type": "ADJACENT_MINUS_1",
+      "weight": 1,
+    },
+    {
+      "to": "8B",
+      "type": "RELATIVE_MAJOR_MINOR",
+      "weight": 1,
+    },
+    {
+      "to": "7B",
+      "type": "DIAGONAL_DOMINANT",
+      "weight": 2,
+    },
+    {
+      "to": "10A",
+      "type": "ENERGY_BOOST_2",
+      "weight": 3,
+    },
+    {
+      "to": "11B",
+      "type": "PARALLEL_KEY",
+      "weight": 5,
+    },
+    {
+      "to": "3A",
+      "type": "SEMITONE_UP",
+      "weight": 5,
+    },
+  ],
+  "8B": [
+    {
+      "to": "8B",
+      "type": "SAME_KEY",
+      "weight": 0,
+    },
+    {
+      "to": "9B",
+      "type": "ADJACENT_PLUS_1",
+      "weight": 1,
+    },
+    {
+      "to": "7B",
+      "type": "ADJACENT_MINUS_1",
+      "weight": 1,
+    },
+    {
+      "to": "8A",
+      "type": "RELATIVE_MAJOR_MINOR",
+      "weight": 1,
+    },
+    {
+      "to": "9A",
+      "type": "DIAGONAL_DOMINANT",
+      "weight": 2,
+    },
+    {
+      "to": "10B",
+      "type": "ENERGY_BOOST_2",
+      "weight": 3,
+    },
+    {
+      "to": "5A",
+      "type": "PARALLEL_KEY",
+      "weight": 5,
+    },
+    {
+      "to": "3B",
+      "type": "SEMITONE_UP",
+      "weight": 5,
+    },
+  ],
+  "9A": [
+    {
+      "to": "9A",
+      "type": "SAME_KEY",
+      "weight": 0,
+    },
+    {
+      "to": "10A",
+      "type": "ADJACENT_PLUS_1",
+      "weight": 1,
+    },
+    {
+      "to": "8A",
+      "type": "ADJACENT_MINUS_1",
+      "weight": 1,
+    },
+    {
+      "to": "9B",
+      "type": "RELATIVE_MAJOR_MINOR",
+      "weight": 1,
+    },
+    {
+      "to": "8B",
+      "type": "DIAGONAL_DOMINANT",
+      "weight": 2,
+    },
+    {
+      "to": "11A",
+      "type": "ENERGY_BOOST_2",
+      "weight": 3,
+    },
+    {
+      "to": "12B",
+      "type": "PARALLEL_KEY",
+      "weight": 5,
+    },
+    {
+      "to": "4A",
+      "type": "SEMITONE_UP",
+      "weight": 5,
+    },
+  ],
+  "9B": [
+    {
+      "to": "9B",
+      "type": "SAME_KEY",
+      "weight": 0,
+    },
+    {
+      "to": "10B",
+      "type": "ADJACENT_PLUS_1",
+      "weight": 1,
+    },
+    {
+      "to": "8B",
+      "type": "ADJACENT_MINUS_1",
+      "weight": 1,
+    },
+    {
+      "to": "9A",
+      "type": "RELATIVE_MAJOR_MINOR",
+      "weight": 1,
+    },
+    {
+      "to": "10A",
+      "type": "DIAGONAL_DOMINANT",
+      "weight": 2,
+    },
+    {
+      "to": "11B",
+      "type": "ENERGY_BOOST_2",
+      "weight": 3,
+    },
+    {
+      "to": "6A",
+      "type": "PARALLEL_KEY",
+      "weight": 5,
+    },
+    {
+      "to": "4B",
+      "type": "SEMITONE_UP",
+      "weight": 5,
+    },
+  ],
+}
+`;
