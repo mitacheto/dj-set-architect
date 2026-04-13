@@ -11,7 +11,7 @@ const TRANSITION_DESCRIPTIONS: Record<TransitionType, string> = {
   [TransitionType.DIAGONAL_DOMINANT]: 'Diagonal dominant — subtle energy shift',
   [TransitionType.ENERGY_BOOST_2]: 'Energy boost — two steps up on the wheel',
   [TransitionType.PARALLEL_KEY]:
-    'Parallel key — same root, switch major/minor (7 semitones)',
+    'Parallel key — same root, switch major/minor',
   [TransitionType.SEMITONE_UP]:
     'Semitone up — dramatic key change (+1 semitone)',
   [TransitionType.EXPERIMENTAL]:
@@ -52,10 +52,12 @@ function makeEdge(
  *     nB → (n-1)A  ✗   NOT valid
  *     nA → (n+1)B  ✗   NOT valid
  * - ENERGY_BOOST_2: n→(n+2), same letter (weight 3)
- * - PARALLEL_KEY: nA→(n+7)B, nB→(n-7)A, i.e. +7 mod 12 for A→B, -7 for B→A (weight 5)
- *   This maps to the parallel major/minor (same root note).
+ * - PARALLEL_KEY: nA→(n+3)B, nB→(n-3)A (weight 5)
+ *   +3 positions across rings = same root note, different mode (e.g., 8A/Am → 11B/A major).
+ *   The +3 offset works because the wheel is ordered by fifths: relative major is +0 across
+ *   rings (3 semitones), parallel major is +7 semitones from there, which is +3 fifths.
  * - SEMITONE_UP: n→(n+7), same letter (weight 5)
- *   Moving 7 positions on the wheel = +1 semitone.
+ *   +7 positions on the fifths-ordered wheel = 7×7 = 49 = 1 semitone (mod 12).
  */
 function buildAdjacencyList(): Map<CamelotKey, CamelotEdge[]> {
   const graph = new Map<CamelotKey, CamelotEdge[]>();
@@ -105,7 +107,6 @@ function buildAdjacencyList(): Map<CamelotKey, CamelotEdge[]> {
     );
 
     // PARALLEL KEY: same root note, different mode
-    // On the Camelot wheel, parallel keys are 3 positions apart across rings:
     // nA → (n+3)B  (e.g., 8A/Am → 11B/A major)
     // nB → (n-3)A  (e.g., 11B/A major → 8A/Am)
     if (letter === 'A') {
