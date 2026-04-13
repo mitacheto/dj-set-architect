@@ -220,7 +220,7 @@ export function getBestPath(
   let current: CamelotKey | undefined = to;
 
   while (current && prev.has(current)) {
-    const previous = prev.get(current)!;
+    const previous: CamelotKey = prev.get(current)!;
     const transition = getTransition(previous, current)!;
     path.unshift(transition);
     current = previous;

@@ -46,6 +46,16 @@
   --radius-2xl: calc(var(--radius) * 1.8);
   --radius-3xl: calc(var(--radius) * 2.2);
   --radius-4xl: calc(var(--radius) * 2.6);
+  --color-camelot-same: var(--camelot-same);
+  --color-camelot-adjacent: var(--camelot-adjacent);
+  --color-camelot-relative: var(--camelot-relative);
+  --color-camelot-diagonal: var(--camelot-diagonal);
+  --color-camelot-energy: var(--camelot-energy);
+  --color-camelot-parallel: var(--camelot-parallel);
+  --color-camelot-semitone: var(--camelot-semitone);
+  --color-camelot-experimental: var(--camelot-experimental);
+  --color-camelot-inner: var(--camelot-inner);
+  --color-camelot-outer: var(--camelot-outer);
 }
 
 :root {
@@ -81,6 +91,17 @@
   --sidebar-accent-foreground: oklch(0.205 0 0);
   --sidebar-border: oklch(0.922 0 0);
   --sidebar-ring: oklch(0.708 0 0);
+  /* Camelot wheel colors — light mode */
+  --camelot-same: oklch(0.72 0.19 142);
+  --camelot-adjacent: oklch(0.68 0.16 245);
+  --camelot-relative: oklch(0.65 0.2 300);
+  --camelot-diagonal: oklch(0.7 0.15 200);
+  --camelot-energy: oklch(0.75 0.18 65);
+  --camelot-parallel: oklch(0.7 0.15 330);
+  --camelot-semitone: oklch(0.7 0.12 30);
+  --camelot-experimental: oklch(0.65 0.22 25);
+  --camelot-inner: oklch(0.92 0.01 260);
+  --camelot-outer: oklch(0.95 0.01 260);
 }
 
 .dark {
@@ -115,6 +136,17 @@
   --sidebar-accent-foreground: oklch(0.985 0 0);
   --sidebar-border: oklch(1 0 0 / 10%);
   --sidebar-ring: oklch(0.556 0 0);
+  /* Camelot wheel colors — dark mode */
+  --camelot-same: oklch(0.65 0.22 142);
+  --camelot-adjacent: oklch(0.6 0.18 245);
+  --camelot-relative: oklch(0.58 0.22 300);
+  --camelot-diagonal: oklch(0.62 0.17 200);
+  --camelot-energy: oklch(0.68 0.2 65);
+  --camelot-parallel: oklch(0.62 0.17 330);
+  --camelot-semitone: oklch(0.62 0.14 30);
+  --camelot-experimental: oklch(0.58 0.24 25);
+  --camelot-inner: oklch(0.25 0.01 260);
+  --camelot-outer: oklch(0.3 0.01 260);
 }
 
 @layer base {
