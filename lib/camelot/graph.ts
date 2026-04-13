@@ -10,8 +10,7 @@ const TRANSITION_DESCRIPTIONS: Record<TransitionType, string> = {
     'Relative major/minor — same number, switch A↔B',
   [TransitionType.DIAGONAL_DOMINANT]: 'Diagonal dominant — subtle energy shift',
   [TransitionType.ENERGY_BOOST_2]: 'Energy boost — two steps up on the wheel',
-  [TransitionType.PARALLEL_KEY]:
-    'Parallel key — same root, switch major/minor',
+  [TransitionType.PARALLEL_KEY]: 'Parallel key — same root, switch major/minor',
   [TransitionType.SEMITONE_UP]:
     'Semitone up — dramatic key change (+1 semitone)',
   [TransitionType.EXPERIMENTAL]:
